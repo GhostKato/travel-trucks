@@ -14,7 +14,7 @@ The project is designed to help users quickly and easily find vehicles with the 
    - Intuitive and user-friendly design.
    - Search trucks by various parameters.
    - Filters by location, fuel type, transmission, and amenities.
-   - Date selection for booking through an interactive Date Picker.
+   - Date selection for booking through an interactive `Date Picker`.
 
 ![Catalog Page](./src/img/readme/catalog.png)
 
@@ -31,13 +31,13 @@ The project is designed to help users quickly and easily find vehicles with the 
 3.  **Booking Form:**
 
     - Fill in a form with name, email, date, and comment for the manager.
-    - Data validation using Formik + Yup.
+    - Data validation using `Formik` + `Yup`.
 
 ![Booking Form](./src/img/readme/form.png)
 
 4.  **Favorite Trucks:**
 
-    - Saving selected trucks locally using redux-persist.
+    - Saving selected trucks locally using `redux-persist`.
 
 ![Favorite Page](./src/img/readme/favorite.png)
 
@@ -56,11 +56,11 @@ The project is designed to help users quickly and easily find vehicles with the 
 2. **Functionality Development:**
 
    - Implementation of filters, detail pages, booking forms.
-   - Setting up Redux state management including favorites.
+   - Setting up `Redux` state management including favorites.
 
 3. **API Integration:**
 
-   - Using Axios for backend requests.
+   - Using `Axios` for backend requests.
 
 4. **Testing:**
 
@@ -86,22 +86,22 @@ The project is designed to help users quickly and easily find vehicles with the 
 
 1. **Programming Languages:**
 
-   - TypeScript
-   - JavaScript
+   - `TypeScript`
+   - `JavaScript`
 
 2. **Frameworks and Libraries:**
 
-   - React
-   - Redux Toolkit + redux-persist
-   - Formik + Yup
-   - React Date Picker
-   - React Icons
-   - clsx
-   - Axios
+   - `React`
+   - `Redux Toolkit` + `redux-persist`
+   - `Formik` + `Yup`
+   - `React Date Picker`
+   - `React Icons`
+   - `clsx`
+   - `Axios`
 
 3. **Other Tools:**
-   - CSS (responsive design)
-   - Git
+   - `CSS` (responsive design)
+   - `Git`
 
 ---
 

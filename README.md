@@ -9,68 +9,59 @@ The project is designed to help users quickly and easily find vehicles with the 
 
 ## Key Features:
 
-1. **Interface:**
+1\. **Interface:**
 
-   - Intuitive and user-friendly design.
-   - Search trucks by various parameters.
-   - Filters by location, fuel type, transmission, and amenities.
-   - Date selection for booking through an interactive `Date Picker`.
+- Intuitive and user-friendly design.
+- Search trucks by various parameters.
+- Filters by location, fuel type, transmission, and amenities.
+- Date selection for booking through an interactive `Date Picker`.
 
 ![Catalog Page](./src/img/readme/catalog.png)
 
-2. **Truck Details:**
+2\. **Truck Details:**
 
-   - Detailed information for each truck (photos, description, equipment).
-   - User reviews.
-   - Ability to add trucks to favorites.
+- Detailed information for each truck (photos, description, equipment).
+- User reviews.
+- Ability to add trucks to favorites.
 
 ![Truck Details Page](./src/img/readme/details.png)
 ![Features](./src/img/readme/features.png)
 ![Reviews](./src/img/readme/reviews.png)
 
-3.  **Booking Form:**
+3\. **Booking Form:**
 
-    - Fill in a form with name, email, date, and comment for the manager.
-    - Data validation using `Formik` + `Yup`.
+- Fill in a form with `name`, `email`, `date`, and `comment` for the manager.
+- Data validation using `Formik` + `Yup`.
 
 ![Booking Form](./src/img/readme/form.png)
 
-4.  **Favorite Trucks:**
+4\. **Favorite Trucks:**
 
-    - Saving selected trucks locally using `redux-persist`.
+- Saving selected trucks locally using `redux-persist`.
 
 ![Favorite Page](./src/img/readme/favorite.png)
 
-5. **Responsive Design:**
+5\. **Responsive Design:**
 
-   - Proper display and usability on mobile devices, tablets, and desktops.
-
-
+- Proper display and usability on `mobile devices`, `tablets`, and `desktops`.
 
 ## Development Stages:
 
 1. **Interface Design:**
-
-   - Style selection, layout creation, and UX/UI planning.
+   - Style selection, layout creation, and `UX/UI` planning.
 
 2. **Functionality Development:**
-
    - Implementation of filters, detail pages, booking forms.
    - Setting up `Redux` state management including favorites.
 
 3. **API Integration:**
-
    - Using `Axios` for backend requests.
 
 4. **Testing:**
-
    - Checking responsiveness, form validation, and functionality on various devices.
 
 5. **Launch and Support:**
-
    - Project release, collecting user feedback, bug fixes, and feature improvements.
-
-
 
 ## Benefits:
 
@@ -80,17 +71,13 @@ The project is designed to help users quickly and easily find vehicles with the 
 - Saving favorite trucks for quick access.
 - Mobile-friendly thanks to responsive design.
 
-
-
 ## Technologies Used:
 
 1. **Programming Languages:**
-
    - `TypeScript`
    - `JavaScript`
 
 2. **Frameworks and Libraries:**
-
    - `React`
    - `Redux Toolkit` + `redux-persist`
    - `Formik` + `Yup`

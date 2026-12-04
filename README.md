@@ -1,13 +1,13 @@
 # Individual project: 🚐 travel trucks
 
-### Description:
+## Description:
 
 Is a convenient web application for searching and renting campers (travel trucks).  
 The project is designed to help users quickly and easily find vehicles with the desired features to plan comfortable trips.
 
 ![Home Page](./src/img/readme/home.png)
 
-### Key Features:
+## Key Features:
 
 1. **Interface:**
 
@@ -45,9 +45,9 @@ The project is designed to help users quickly and easily find vehicles with the 
 
    - Proper display and usability on mobile devices, tablets, and desktops.
 
----
 
-### Development Stages:
+
+## Development Stages:
 
 1. **Interface Design:**
 
@@ -70,9 +70,9 @@ The project is designed to help users quickly and easily find vehicles with the 
 
    - Project release, collecting user feedback, bug fixes, and feature improvements.
 
----
 
-### Benefits:
+
+## Benefits:
 
 - Fast and convenient camper search with multiple filter options.
 - Ability to view detailed information and user reviews.
@@ -80,9 +80,9 @@ The project is designed to help users quickly and easily find vehicles with the 
 - Saving favorite trucks for quick access.
 - Mobile-friendly thanks to responsive design.
 
----
 
-### Technologies Used:
+
+## Technologies Used:
 
 1. **Programming Languages:**
 
